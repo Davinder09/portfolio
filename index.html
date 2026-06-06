@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davinder Singh | Web & Digital Marketing Specialist</title>
+    <!-- Tailwind CSS for modern layout design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            900: '#0B0F19', // Deep Obsidian background
+                            800: '#151B2C', // Card background
+                            700: '#1E2640', // Borders
+                        },
+                        brand: {
+                            accent: '#6366F1', // Indigo accent
+                            neon: '#06B6D4',   // Cyan glow
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #FFF 30%, #6366F1 70%, #06B6D4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-effect {
+            box-shadow: 0 0 40px -10px rgba(99, 102, 241, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-dark-900 text-gray-300 antialiased selection:bg-brand-accent selection:text-white">
+
+    <!-- Ambient Background Glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] bg-gradient-to-b from-brand-accent/10 to-transparent blur-[120px] pointer-events-none z-0"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-dark-900/80 backdrop-blur-md border-b border-dark-700/60 shadow-2xl">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">DAVINDER SINGH</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#about" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">About</a>
+                        <a href="#skills" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Core Competencies</a>
+                        <a href="#experience" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Experience</a>
+                        <a href="#projects" class="text-gray-400 hover:text-white text-sm font-medium transition-colors">Featured Projects</a>
+                        <a href="#contact" class="bg-gradient-to-r from-brand-accent to-brand-neon hover:opacity-90 text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-lg shadow-brand-accent/20 transition-all">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Professional Summary -->
+    <section id="about" class="relative pt-20 pb-24 lg:pt-32 lg:pb-40 overflow-hidden z-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-accent/10 border border-brand-accent/30 text-brand-accent tracking-wide uppercase">
+                        <span class="w-1.5 h-1.5 rounded-full bg-brand-neon mr-2 animate-pulse"></span>Open to Professional Opportunities
+                    </span>
+                    <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
+                        <span class="gradient-text">Web & Digital Marketing Specialist</span>
+                    </h1>
+                    <p class="text-lg text-gray-400 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Web & Digital Marketing Specialist with experience independently managing the design, development, optimization, and marketing of multiple business websites across Canada. Skilled in Wix, Shopify, and WordPress, with strong expertise in SEO, Google Ads, Google Analytics, and Google Search Console.
+                    </p>
+                    
+                    <!-- Professional Contact Details -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4 text-xs font-medium text-gray-400">
+                        <a href="mailto:davinder.hans78@gmail.com" class="flex items-center bg-dark-800 border border-dark-700/60 hover:border-brand-accent/40 px-4 py-2 rounded-xl transition-all"><i class="fa-solid fa-envelope text-brand-neon mr-2.5"></i>davinder.hans78@gmail.com</a>
+                        <a href="https://linkedin.com/in/davinder-singh-b13189146/" target="_blank" class="flex items-center bg-dark-800 border border-dark-700/60 hover:border-brand-accent/40 px-4 py-2 rounded-xl transition-all"><i class="fa-brands fa-linkedin text-brand-neon mr-2.5"></i>linkedin.com/in/davinder-singh-b13189146/</a>
+                    </div>
+                    
+                    <div class="pt-4 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl text-white bg-gradient-to-r from-brand-accent to-brand-neon shadow-xl shadow-brand-accent/10 hover:shadow-brand-accent/20 hover:scale-[1.02] transition-all">
+                            Get In Touch <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                        <a href="#projects" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold rounded-xl text-gray-300 bg-dark-800 border border-dark-700 hover:bg-dark-700/50 transition-all">
+                            View Managed Platforms
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <!-- Professional Tech Asset Imagery Placeholder -->
+                    <div class="relative w-full max-w-md rounded-3xl p-3 bg-gradient-to-b from-dark-700 to-dark-900 border border-dark-700 shadow-2xl glow-effect group">
+                        <div class="relative rounded-2xl overflow-hidden aspect-square bg-dark-900">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Web Performance Optimization Graphics" class="w-full h-full object-cover grayscale opacity-75 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Competencies Section -->
+    <section id="skills" class="py-24 bg-dark-800/40 border-t border-b border-dark-700/50 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">Core Competencies</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-brand-accent to-brand-neon mx-auto mt-4 rounded-full"></div>
+                <p class="mt-6 text-gray-400 text-lg">A comprehensive overview of technical proficiencies across development, analytics, and marketing platforms.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Web & Digital Marketing -->
+                <div class="bg-dark-800/50 rounded-2xl p-8 border border-dark-700/60 hover:border-brand-accent/30 shadow-xl transition-all hover:-translate-y-1 duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-accent/20 to-brand-accent/5 flex items-center justify-center text-brand-accent text-xl mb-8 border border-brand-accent/30">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Web & Digital Marketing</h3>
+                    <ul class="space-y-3.5 text-sm text-gray-400">
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>Website Design & Dev</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>SEO (On-page & Technical)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>Google Ads Setup & Opt</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>Analytics & Search Console</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>E-commerce Management</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>Conversion Rate Opt (CRO)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-neon mt-1 mr-2.5"></i>Domain & DNS Management</li>
+                    </ul>
+                </div>
+
+                <!-- Email & Automation -->
+                <div class="bg-dark-800/50 rounded-2xl p-8 border border-dark-700/60 hover:border-brand-accent/30 shadow-xl transition-all hover:-translate-y-1 duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-neon/20 to-brand-neon/5 flex items-center justify-center text-brand-neon text-xl mb-8 border border-brand-neon/30">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Email & Automation</h3>
+                    <ul class="space-y-3.5 text-sm text-gray-400">
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>Campaign Management</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>Mailchimp Automation</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>List Segmentation</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>Newsletter Design</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>Performance Tracking</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>Open Rate & CTR Opt</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-brand-accent mt-1 mr-2.5"></i>Workflow Optimization</li>
+                    </ul>
+                </div>
+
+                <!-- Content & AI Tools -->
+                <div class="bg-dark-800/50 rounded-2xl p-8 border border-dark-700/60 hover:border-brand-accent/30 shadow-xl transition-all hover:-translate-y-1 duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500/20 to-purple-500/5 flex items-center justify-center text-purple-400 text-xl mb-8 border border-purple-500/30">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Content & AI Tools</h3>
+                    <ul class="space-y-3.5 text-sm text-gray-400">
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-purple-400 mt-1 mr-2.5"></i>AI Content (ChatGPT/Gemini)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-purple-400 mt-1 mr-2.5"></i>Voice Gen (ElevenLabs)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-purple-400 mt-1 mr-2.5"></i>Video Editing (Final Cut Pro)</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-purple-400 mt-1 mr-2.5"></i>Short-form Video Content</li>
+                        <li class="flex items-start"><i class="fa-solid fa-angle-right text-purple-400 mt-1 mr-2.5"></i>Marketing Copywriting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience" class="py-24 relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-20">
+            <h2 class="text-3xl font-extrabold text-white sm:text-5xl">Professional Experience</h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-brand-accent to-brand-neon mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="relative border-l-2 border-dark-700 ml-4 md:ml-6 pl-8 space-y-12">
+            <div class="relative group">
+                <!-- Status Node marker -->
+                <span class="absolute -left-[41px] top-1.5 bg-dark-900 border-2 border-brand-accent w-5 h-5 rounded-full flex items-center justify-center shadow-lg group-hover:border-brand-neon transition-colors">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-accent group-hover:bg-brand-neon"></span>
+                </span>
+                
+                <div class="flex flex-col md:flex-row md:justify-between md:items-baseline gap-2 mb-4">
+                    <h3 class="text-2xl font-bold text-white group-hover:text-brand-accent transition-colors">Independent Web & Digital Marketing Specialist</h3>
+                    <span class="text-xs font-semibold tracking-wider text-brand-neon bg-brand-neon/10 border border-brand-neon/30 px-3 py-1 rounded-md shrink-0 w-fit">2023 - PRESENT</span>
+                </div>
+                
+                <p class="text-gray-400 text-base leading-relaxed mb-6">
+                    Responsible for end-to-end website development, SEO implementation, digital marketing, and content creation for multiple business websites across Canada.
+                </p>
+                
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-400">
+                    <li class="flex items-start bg-dark-800/40 p-4 rounded-xl border border-dark-700/40 shadow-sm"><i class="fa-solid fa-check text-brand-neon mr-3 mt-0.5"></i>Designed, developed, and maintained multiple business websites across different industries.</li>
+                    <li class="flex items-start bg-dark-800/40 p-4 rounded-xl border border-dark-700/40 shadow-sm"><i class="fa-solid fa-check text-brand-neon mr-3 mt-0.5"></i>Implemented targeted SEO strategies including keyword research, on-page optimization, and strategic internal linking.</li>
+                    <li class="flex items-start bg-dark-800/40 p-4 rounded-xl border border-dark-700/40 shadow-sm"><i class="fa-solid fa-check text-brand-neon mr-3 mt-0.5"></i>Managed core Google Ads campaigns and executed end-to-end performance optimization.</li>
+                    <li class="flex items-start bg-dark-800/40 p-4 rounded-xl border border-dark-700/40 shadow-sm"><i class="fa-solid fa-check text-brand-neon mr-3 mt-0.5"></i>Integrated Google Analytics and Google Search Console for real-time performance tracking and executive reporting.</li>
+                    <li class="flex items-start bg-dark-800/40 p-4 rounded-xl border border-dark-700/40 shadow-sm"><i class="fa-solid fa-check text-brand-neon mr-3 mt-0.5"></i>Supported enterprise domain configuration, DNS setup, and comprehensive technical troubleshooting via GoDaddy.</li>
+                    <li class="flex items-start bg-dark-800/40 p-4 rounded-xl border border-dark-700/40 shadow-sm"><i class="fa-solid fa-check text-brand-neon mr-3 mt-0.5"></i>Managed conversion-centric email marketing campaigns using Mailchimp, including custom automation workflows and health reporting.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="py-24 bg-dark-800/30 border-t border-dark-700/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">Featured Projects & Managed Platforms</h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-brand-accent to-brand-neon mx-auto mt-4 rounded-full"></div>
+                <p class="mt-6 text-gray-400 text-lg">A selection of corporate platforms built and structurally optimized under my management.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-dark-800/60 rounded-2xl overflow-hidden border border-dark-700/60 shadow-xl hover:border-brand-accent/40 flex flex-col group transition-all duration-300">
+                    <div class="h-52 bg-dark-900 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" alt="Trailers and Logistics Infrastructure" class="w-full h-full object-cover grayscale opacity-50 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-800 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-bold text-white">Trailers & Equipment</h3>
+                                <a href="https://www.trailersandequipment.ca" target="_blank" class="text-xs font-semibold text-brand-neon hover:text-white transition-colors bg-brand-neon/10 border border-brand-neon/20 px-2.5 py-1 rounded-md">Live Site <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i></a>
+                            </div>
+                            <p class="text-sm text-gray-400 font-medium mt-2">www.trailersandequipment.ca</p>
+                            <ul class="text-sm text-gray-400 space-y-2.5 mt-4 border-t border-dark-700/60 pt-4">
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Developed and structured the complete website using Wix, utilizing an SEO-focused modern architecture.</li>
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Built a comprehensive product catalog layout and optimized service-based content delivery.</li>
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Executed targeted keyword indexing, structural metadata optimization, and analytics tool integrations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-dark-800/60 rounded-2xl overflow-hidden border border-dark-700/60 shadow-xl hover:border-brand-accent/40 flex flex-col group transition-all duration-300">
+                    <div class="h-52 bg-dark-900 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="Industrial Corporate Pages" class="w-full h-full object-cover grayscale opacity-50 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-800 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-bold text-white">Industrial Cleaning Services</h3>
+                                <a href="https://www.industrialcleaning.com" target="_blank" class="text-xs font-semibold text-brand-neon hover:text-white transition-colors bg-brand-neon/10 border border-brand-neon/20 px-2.5 py-1 rounded-md">Live Site <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i></a>
+                            </div>
+                            <p class="text-sm text-gray-400 font-medium mt-2">www.industrialcleaning.com</p>
+                            <ul class="text-sm text-gray-400 space-y-2.5 mt-4 border-t border-dark-700/60 pt-4">
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Developed high-performing, SEO-optimized service catalog pages and site taxonomy.</li>
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Achieved top organic visibility and high Google search rankings for competitive regional keywords.</li>
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Monitored search health, indexing, and overall query performance via dedicated Search Console management.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-dark-800/60 rounded-2xl overflow-hidden border border-dark-700/60 shadow-xl hover:border-brand-accent/40 flex flex-col group transition-all duration-300">
+                    <div class="h-52 bg-dark-900 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Corporate Platform Layout" class="w-full h-full object-cover grayscale opacity-50 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-800 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-bold text-white">The High Level Group</h3>
+                                <a href="https://www.thehighlevelgroup.ca" target="_blank" class="text-xs font-semibold text-brand-neon hover:text-white transition-colors bg-brand-neon/10 border border-brand-neon/20 px-2.5 py-1 rounded-md">Live Site <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i></a>
+                            </div>
+                            <p class="text-sm text-gray-400 font-medium mt-2">www.thehighlevelgroup.ca</p>
+                            <ul class="text-sm text-gray-400 space-y-2.5 mt-4 border-t border-dark-700/60 pt-4">
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Engineered corporate website featuring polished UI/UX workflows and seamless service presentation layouts.</li>
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Improved navigation pathways, user conversion flows, keyword structuring, and ongoing performance health.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-dark-800/60 rounded-2xl overflow-hidden border border-dark-700/60 shadow-xl hover:border-brand-accent/40 flex flex-col group transition-all duration-300">
+                    <div class="h-52 bg-dark-900 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=600&q=80" alt="Storage and Logistics Web UI" class="w-full h-full object-cover grayscale opacity-50 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-800 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-bold text-white">High Level Storage</h3>
+                                <a href="https://www.highlevelstorage.ca" target="_blank" class="text-xs font-semibold text-brand-neon hover:text-white transition-colors bg-brand-neon/10 border border-brand-neon/20 px-2.5 py-1 rounded-md">Live Site <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i></a>
+                            </div>
+                            <p class="text-sm text-gray-400 font-medium mt-2">www.highlevelstorage.ca</p>
+                            <ul class="text-sm text-gray-400 space-y-2.5 mt-4 border-t border-dark-700/60 pt-4">
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Designed and deployed a highly conversion-focused website structure tailored to storage logistics services.</li>
+                                <li class="flex items-start"><i class="fa-solid fa-minus text-brand-accent mr-2 mt-1.5 shrink-0"></i>Optimized technical SEO positioning for industry-specific terms and integrated analytics to measure engagement.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials Section -->
+    <section class="py-20 border-b border-dark-700/60 bg-dark-900">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 divide-y md:divide-y-0 md:divide-x divide-dark-700/70">
+                <div class="space-y-6">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-brand-neon">Education</h4>
+                    <div class="border-l-2 border-brand-accent/40 pl-4 py-1">
+                        <p class="text-base font-bold text-white">Bachelor of Information Technology</p>
+                        <p class="text-sm text-gray-400">Rayat Bahra University</p>
+                    </div>
+                    <div class="border-l-2 border-brand-accent/40 pl-4 py-1">
+                        <p class="text-base font-bold text-white">Diploma in Web Design & Development</p>
+                        <p class="text-sm text-gray-400">Conestoga College</p>
+                    </div>
+                </div>
+                <div class="pt-8 md:pt-0 md:pl-12 space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-brand-neon">Key Strengths</h4>
+                    <ul class="space-y-3.5 text-sm text-gray-400">
+                        <li class="flex items-center"><i class="fa-solid fa-shield-halved text-brand-accent mr-3 text-xs"></i>End-to-end digital marketing leadership</li>
+                        <li class="flex items-center"><i class="fa-solid fa-shield-halved text-brand-accent mr-3 text-xs"></i>Strong SEO execution & organic visibility</li>
+                        <li class="flex items-center"><i class="fa-solid fa-shield-halved text-brand-accent mr-3 text-xs"></i>Independent multi-platform management</li>
+                        <li class="flex items-center"><i class="fa-solid fa-shield-halved text-brand-accent mr-3 text-xs"></i>AI tool integration into workflows</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Contact Section -->
+    <section id="contact" class="py-24 relative overflow-hidden">
+        <div class="absolute bottom-0 right-0 w-[400px] h-[400px] bg-brand-neon/5 blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold text-white sm:text-5xl">Professional Inquiry</h2>
+                <p class="mt-4 text-gray-400 text-lg">Please submit the form below to initiate communication regarding project scopes or professional roles.</p>
+            </div>
+
+            <form id="portfolioContactForm" action="https://formspree.io/f/xzdqdavk" method="POST" class="space-y-6 bg-dark-800/80 p-8 sm:p-10 rounded-3xl border border-dark-700/60 shadow-2xl backdrop-blur-sm">
+                <div>
+                    <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Full Name</label>
+                    <!-- Added name="name" -->
+                    <input type="text" id="name" name="name" required class="block w-full px-4 py-3.5 bg-dark-900 border border-dark-700 text-white rounded-xl focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-colors" placeholder="John Doe">
+                </div>
+                <div>
+                    <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Email Address</label>
+                    <!-- Added name="email" -->
+                    <input type="email" id="email" name="email" required class="block w-full px-4 py-3.5 bg-dark-900 border border-dark-700 text-white rounded-xl focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-colors" placeholder="john.doe@company.com">
+                </div>
+                <div>
+                    <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Message Body</label>
+                    <!-- Added name="message" -->
+                    <textarea id="message" name="message" rows="4" required class="block w-full px-4 py-3.5 bg-dark-900 border border-dark-700 text-white rounded-xl focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent transition-colors resize-none" placeholder="Provide details regarding your project..."></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="w-full inline-flex justify-center items-center px-6 py-4 text-base font-bold rounded-xl text-white bg-gradient-to-r from-brand-accent to-brand-neon hover:opacity-95 shadow-lg transition-all hover:scale-[1.01]">
+                        Submit Message <i class="fa-solid fa-paper-plane ml-2.5 text-xs"></i>
+                    </button>
+                </div>
+                <div id="formStatus" class="hidden text-sm text-center font-medium p-3 rounded-xl border"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-900 border-t border-dark-700/60 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <span class="text-xs text-gray-500 tracking-wide">&copy; 2026 Davinder Singh. All rights reserved.</span>
+            <div class="flex space-x-6 text-lg text-gray-400">
+                <a href="mailto:davinder.hans78@gmail.com" class="hover:text-white transition-colors"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/davinder-singh-b13189146/" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Form Script -->
+    <script>
+        const form = document.getElementById('portfolioContactForm');
+        const statusBox = document.getElementById('formStatus');
+
+        form.addEventListener('submit', async function(event) {
+            event.preventDefault();
+            
+            // Target Formspree endpoint automatically from form's action attribute
+            const data = new FormData(form);
+            
+            statusBox.classList.remove('hidden', 'bg-red-500/10', 'text-red-400', 'border-red-500/20', 'bg-green-500/10', 'text-green-400', 'border-green-500/20');
+            statusBox.classList.add('bg-blue-500/10', 'text-blue-400', 'border-blue-500/20');
+            statusBox.innerText = "Sending message...";
+            statusBox.classList.remove('hidden');
+
+            try {
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: data,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    statusBox.classList.remove('bg-blue-500/10', 'text-blue-400', 'border-blue-500/20');
+                    statusBox.classList.add('bg-green-500/10', 'text-green-400', 'border-green-500/20');
+                    statusBox.innerText = "Thank you! Your message has been sent successfully.";
+                    form.reset();
+                } else {
+                    const errorData = await response.json();
+                    throw new Error(errorData.error || "Submission failed.");
+                }
+            } catch (error) {
+                statusBox.classList.remove('bg-blue-500/10', 'text-blue-400', 'border-blue-500/20');
+                statusBox.classList.add('bg-red-500/10', 'text-red-400', 'border-red-500/20');
+                statusBox.innerText = "Oops! There was a problem submitting your form.";
+            }
+        });
+    </script>
+</body>
+</html>
